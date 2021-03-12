@@ -2,7 +2,7 @@
 
 
 ## Concept
-![Sketch](https://github.com/Lunarnorthstar/TextGames/blob/main/thumbnail_Image.jpg?raw=true)
+![Sketch](https://github.com/Lunarnorthstar/TextGames/blob/main/thumbnail_ImageSketch.jpg?raw=true)
 
 I began with a concept sketch. I was not sure what direction I wanted to go, so I kept the sketch simple. I knew I wanted to create a level with objects that move the player, and considered some sort of maze. After much consideration, I decided to sketch something with more player choice instead, rather than a planning a maze with only one path to the exit. 
 
