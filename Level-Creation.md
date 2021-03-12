@@ -1,7 +1,5 @@
 # Creating My Level
 
-***
-
 
 ## Concept
 ![Sketch](https://github.com/Lunarnorthstar/TextGames/blob/main/thumbnail_Image.jpg?raw=true)
