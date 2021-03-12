@@ -2,6 +2,7 @@
 
 
 ## Concept
+![Sketch](https://github.com/Lunarnorthstar/TextGames/blob/main/thumbnail_Image.jpg?raw=true)
 
 ## Whiteboxing
 ![WhiteBoxing](https://github.com/Lunarnorthstar/TextGames/blob/main/2DLevel_Whitebox.png?raw=true)
