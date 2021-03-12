@@ -19,7 +19,7 @@ Once the whitebox was complete I decided I was going to make my game into a coll
 ## UI and Improvments
 ![Edits](https://github.com/Lunarnorthstar/TextGames/blob/main/2DLevel_Whitebox_ImprovementsAndUI.png?raw=true)
 
-Then I added in a sprite for my player and made sure that my player would face the direction he was moving. Once the player was finished I started giving functionality to my collectable objects. I began by making the player able to collect the objects, then added UI and a functioning score. In addition, I also added a pause menu to the game.
+After heatmapping I focused on tweaking and improving the feel of the level. I changed the size and placement of the moving areas, edited the length of some of the platforms, and tweaked the strength of the left and right facing moving areas. Then I added in a sprite for my player and made sure that my player would face the direction he was moving. Once the player was finished I started giving functionality to my collectable objects. I began by making the player able to collect the objects, then added UI and a functioning score. In addition, I also added a pause menu to the game.
 
 ## Playtesting
 
