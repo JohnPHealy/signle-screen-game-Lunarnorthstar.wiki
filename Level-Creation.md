@@ -21,7 +21,31 @@ Once the whitebox was complete I decided I was going to make my game into a coll
 
 After heatmapping I focused on tweaking and improving the feel of the level. I changed the size and placement of the moving areas, edited the length of some of the platforms, and tweaked the strength of the left and right facing moving areas. Then I added in a sprite for my player and made sure that my player would face the direction he was moving. Once the player was finished I started giving functionality to my collectable objects. I began by making the player able to collect the objects, then added UI and a functioning score. In addition, I also added a pause menu to the game.
 
-## Playtesting
+# Playtesting
+
+When my game was playtested I received two strong threads of complaints. Almost unanimously the play testers said that the movement was difficult to control, with feedback such as "Dealing with the slightly hypersensitive movement (especially jumping) was the most frustrating moment or aspect of what I just played".
+
+In addition, many play testers also added that they wished the level could be bigger with more challenges. One play tester summed it up nicely saying "If I could change anything I would want a bigger map or a way to lose points so I can challenge myself".
+
+In response, I expanded the level and added more obstacles--Including an obstacle that can reduce your score.
+
+## Applying Feedback
+
+![HeatmapFeedback](https://github.com/Lunarnorthstar/TextGames/blob/main/Feedback_Heatmap.png?raw=true)
+
+Once the level was expanded as per the feedback, I had to place down more collectable objects in order to flesh out the new sections of the map. To do this I employed my heatmap once again. 
+
+## Finishing the Edits
+
+![Feedback Employed](https://github.com/Lunarnorthstar/TextGames/blob/main/Feedback_Level_Extension%20.png?raw=true)
+
+After the level was fully fleshed out with collectable items I tweaked the new portions of the map. It was imperative that the new player controls (especially the jump) still allowed players to navigate all sections of the map. 
+
+In addition to the visual edits, I also edited the force of the moving areas to better compliment the player's new controls. Lastly, to add more variation to the level I added larger and more valuable collectable items.
+
+## Goals
+
+The play testers also brought up some interesting ideas that I wanted to add to my level; such as a collectable item counter that could be used to display how many items are left to collect, as well as a ending screen that was triggered once all the items were collected. 
 
 ## Final Sprites and Edits
 
