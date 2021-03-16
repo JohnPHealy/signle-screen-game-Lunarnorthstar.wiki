@@ -4,12 +4,12 @@
 ## Concept
 ![Sketch](https://github.com/Lunarnorthstar/TextGames/blob/main/thumbnail_ImageSketch.jpg?raw=true)
 
-I began with a concept sketch. I was not sure what direction I wanted to go, so I kept the sketch simple. I knew I wanted to create a level with objects that move the player, and considered some sort of maze. After much consideration, I decided to sketch something with more player choice instead, rather than a planning a maze with only one path to the exit. 
+I began with a concept sketch. I was not sure what direction I wanted to go, so I kept the sketch simple. I knew I wanted to create a level with objects that move the player. At first, I considered some sort of maze. After much consideration, I decided to sketch something with more player choice instead, rather than planning a maze with only one path to the exit. 
 
 ## Whiteboxing
 ![WhiteBoxing](https://github.com/Lunarnorthstar/TextGames/blob/main/2DLevel_Whitebox.png?raw=true)
 
-After completing my sketch, I whiteboxed my level, using a tile map and basic square sprites for my moving areas. The whitebox differed slightly from the sketch as I found the moving areas--especially the upward facing ones--made it difficult to control the player. As a result, I lowered the number of moving areas and simplified the way they connected platforms. 
+After completing my sketch, I whiteboxed my level, using a tilemap and basic square sprites for my moving areas. The whitebox differed slightly from the sketch as I found the moving areas--especially the upward-facing ones--made it difficult to control the player. As a result, I lowered the number of moving areas and simplified the way they connected platforms.  
 
 ## Heatmapping
 ![Heatmapping](https://github.com/Lunarnorthstar/TextGames/blob/main/2DLevel_HeatMap.png?raw=true)
@@ -19,13 +19,13 @@ Once the whitebox was complete I decided I was going to make my game into a coll
 ## UI and Improvments
 ![Edits](https://github.com/Lunarnorthstar/TextGames/blob/main/2DLevel_Whitebox_ImprovementsAndUI.png?raw=true)
 
-After heatmapping I focused on tweaking and improving the feel of the level. I changed the size and placement of the moving areas, edited the length of some of the platforms, and tweaked the strength of the left and right facing moving areas. Then I added in a sprite for my player and made sure that my player would face the direction he was moving. Once the player was finished I started giving functionality to my collectable objects. I began by making the player able to collect the objects, then added UI and a functioning score. In addition, I also added a pause menu to the game.
+After heatmapping, I focused on tweaking and improving the feel of the level. I changed the size and placement of the moving areas, edited the length of some of the platforms, and tweaked the strength of the left and right facing moving areas. Then I added in a sprite for my player and made sure that my player would face the direction he was moving. Once the player was finished I started giving functionality to my collectable objects. I began by making the player able to collect the objects, then added UI and a functioning score. I also added a pause menu to the game.
 
 # Playtesting
 
-When my game was playtested I received two strong threads of complaints. Almost unanimously the play testers said that the movement was difficult to control, with feedback such as "Dealing with the slightly hypersensitive movement (especially jumping) was the most frustrating moment or aspect of what I just played".
+When my game was playtested I received two strong threads of complaints. Almost unanimously the playtesters said that the movement was difficult to control, with feedback such as "Dealing with the slightly hypersensitive movement (especially jumping) was the most frustrating moment or aspect of what I just played".
 
-In addition, many play testers also added that they wished the level could be bigger with more challenges. One play tester summed it up nicely saying "If I could change anything I would want a bigger map or a way to lose points so I can challenge myself".
+In addition, many playtesters also added that they wished the level could be bigger with more challenges. One playtester summed it up nicely saying "If I could change anything I would want a bigger map or a way to lose points so I can challenge myself".
 
 In response, I expanded the level and added more obstacles--Including an obstacle that can reduce your score.
 
@@ -45,7 +45,7 @@ In addition to the visual edits, I also edited the force of the moving areas to 
 
 ## Goals
 
-The play testers also brought up some interesting ideas that I wanted to add to my level; such as a collectable item counter that could be used to display how many items are left to collect, as well as an ending screen that would be triggered once all the items were collected. These things proved to be too difficult for me to easily achieve on my own, so instead of spending copious amounts of time attempting new mechanics, I decided to spend that time polishing what I had. 
+The playtesters also brought up some interesting ideas that I wanted to add to my level; such as a collectable item counter that could be used to display how many items are left to collect, as well as an ending screen that would be triggered once all the items were collected. These things proved to be too difficult for me to easily achieve on my own, so instead of spending copious amounts of time attempting new mechanics, I decided to spend that time polishing what I had. 
 
 If I were able to create my ending screen, it would have looked something like this
 
@@ -57,4 +57,4 @@ It would need to display a final score based of the current score variable, as w
 
 ![Final Sprites](https://github.com/Lunarnorthstar/TextGames/blob/main/Final_Sprites.png?raw=true)
 
-To finish my level I added in the final sprites. I also took some time to adjust the placement and size of the moving areas slightly. At this point I also adjusted the camera zoom and transition to give the level a polished feel.
+To finish my level I added in the final sprites. I also took some time to adjust the placement and size of the moving areas slightly. At this point, I also adjusted the camera zoom and transition to give the level a polished feel.
