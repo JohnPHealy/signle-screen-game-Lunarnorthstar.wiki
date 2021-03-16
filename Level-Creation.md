@@ -59,6 +59,6 @@ It would need to display a final score based of the current score variable, as w
 
 ## Final Sprites and Edits
 
-![Final Sprites](https://github.com/Lunarnorthstar/TextGames/blob/main/2D_Final.png?raw=true)
+![Final Sprites](https://github.com/Lunarnorthstar/TextGames/blob/main/Final_Text.png?raw=true)
 
 To finish my level I added in the final sprites. I also took some time to adjust the placement and size of the moving areas slightly. At this point, I also adjusted the camera zoom and transition to give the level a polished feel.
