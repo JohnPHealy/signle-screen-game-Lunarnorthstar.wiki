@@ -45,7 +45,14 @@ In addition to the visual edits, I also edited the force of the moving areas to 
 
 ## Goals
 
-The play testers also brought up some interesting ideas that I wanted to add to my level; such as a collectable item counter that could be used to display how many items are left to collect, as well as a ending screen that was triggered once all the items were collected. 
+The play testers also brought up some interesting ideas that I wanted to add to my level; such as a collectable item counter that could be used to display how many items are left to collect, as well as an ending screen that would be triggered once all the items were collected. These things proved to be too difficult for me to easily achieve on my own, so instead of spending copious amounts of time attempting new mechanics, I decided to spend that time polishing what I had. 
+
+If I were able to create my ending screen, it would have looked something like this
+
+![Ending Screen](https://github.com/Lunarnorthstar/TextGames/blob/main/Goal_Screen.jpg?raw=true)
+
+It would need to display a final score based of the current score variable, as well as give the player an option to play again and restart the level for an attempt at a better score.
 
 ## Final Sprites and Edits
 
+![Final Sprites](https://github.com/Lunarnorthstar/TextGames/blob/main/Final_Sprites.png?raw=true)
