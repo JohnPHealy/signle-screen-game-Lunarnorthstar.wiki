@@ -14,7 +14,7 @@ After completing my sketch, I whiteboxed my level, using a tilemap and basic squ
 ## Heatmapping
 ![Heatmapping](https://github.com/Lunarnorthstar/TextGames/blob/main/2DLevel_HeatMap.png?raw=true)
 
-Once the whitebox was complete I decided I was going to make my game into a collection game (similar to Pac-man). I placed down some objects and used a trail as a heat map. I used the heat map to show where I had been, looking for areas that were not used as much. This information let me place collectable objects in ways that would better utilize the map I created. Overall this step helped me make a more engaging map and level. 
+Once the whitebox was complete I decided I was going to make my game into a collection game (similar to Pac-man). I placed down some objects and used a trail as a heat map. I used the heat map to show where I had been, looking for areas that were not used as much. This information let me place collectable objects in ways that would better utilize the map I created. Overall this step helped me make a more engaging map and level, as well as detect areas that my players had difficulties with. 
 
 ## UI and Improvments
 ![Edits](https://github.com/Lunarnorthstar/TextGames/blob/main/2DLevel_Whitebox_ImprovementsAndUI.png?raw=true)
@@ -41,7 +41,7 @@ Once the level was expanded as per the feedback, I had to place down more collec
 
 After the level was fully fleshed out with collectable items I tweaked the new portions of the map. It was imperative that the new player controls (especially the jump) still allowed players to navigate all sections of the map. 
 
-In addition to the visual edits, I also edited the force of the moving areas to better compliment the player's new controls. Lastly, to add more variation to the level I added larger and more valuable collectable items.
+In addition to the visual edits, I also edited the force of the moving areas to better complement the player's new controls. Lastly, to add more variation to the level I added larger and more valuable collectable items.
 
 ## Goals
 
